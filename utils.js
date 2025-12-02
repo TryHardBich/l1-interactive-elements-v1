@@ -35,9 +35,16 @@ export function calcEquation(equation) {
   const right = Number(equation.slice(operatorIndex + 1));
 
   switch (operator) {
-    case '+': return String(left + right);
-    case '-': return String(left - right);
-    case '*': return String(left * right);
-    case '/': return String(left / right);
+    case '+':
+      return String(left + right);
+    case '-':
+      return String(left - right);
+    case '*':
+      return String(left * right);
+    case '/':
+      return String(left / right);
+    default:
+      return '';
   }
 }
+

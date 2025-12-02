@@ -1,24 +1,8 @@
-/* Ошибка подсветка input */
 input.error {
   border: 3px solid rgb(255, 71, 71);
 }
 
-/* Кнопка hover */
 button:hover {
   color: rgb(255, 255, 255);
   background-color: rgb(97, 100, 103);
-}
-
-/* Результат — видимый текст */
-.result {
-  margin-top: 8px;
-  font-weight: bold;
-  color: rgb(50, 50, 50);
-}
-
-/* Стандартная граница input */
-input {
-  border: 1px solid rgb(214, 214, 231);
-  padding: 4px 8px;
-  font-size: 16px;
 }
